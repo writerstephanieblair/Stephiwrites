@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Stephi Writes</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold tracking-tight text-blue-600">Stephi Writes</a>
+            <div class="hidden md:flex space-x-8 font-medium text-sm items-center">
+                <a href="index.html" class="text-slate-700 hover:text-blue-600 transition">Home</a>
+                <a href="About.HTML" class="text-slate-700 hover:text-blue-600 transition">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-16 lg:py-24 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-3">Our Insights</p>
+            <h1 class="text-4xl lg:text-6xl font-extrabold tracking-tight mb-6">
+                The <span class="text-blue-600">Latest</span> Updates
+            </h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                I don't have any blog posts yet, but check back soon for updates on my writing journey and upcoming publications!
+        </div>
+    </header>
+
+    <main class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <article class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=600&auto=format&fit=crop" 
+                         alt="Laptop on desk with code" 
+                         class="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4 text-sm text-slate-500">
+                            <span class="bg-blue-50 text-blue-700 font-medium px-3 py-1 rounded-full text-xs">Development</span>
+                            <span>•</span>
+                            <span>May 15, 2026</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-4 group-hover:text-blue-600 transition">Mastering React in 2026</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">An in-depth look at the newest React features and how to leverage them for scalable front-end applications...</p>
+                        <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1.5">Read More <span class="transition-transform group-hover:translate-x-1">→</span></a>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=600&auto=format&fit=crop" 
+                         alt="Person holding phone with graph" 
+                         class="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4 text-sm text-slate-500">
+                            <span class="bg-indigo-50 text-indigo-700 font-medium px-3 py-1 rounded-full text-xs">Analytics</span>
+                            <span>•</span>
+                            <span>May 12, 2026</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-4 group-hover:text-blue-600 transition">Data-Driven Design</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">Learn how we use user behavior analytics to make critical design decisions and improve conversion rates...</p>
+                        <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1.5">Read More <span class="transition-transform group-hover:translate-x-1">→</span></a>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1522204523234-8729aa6e3d5f?q=80&w=600&auto=format&fit=crop" 
+                         alt="Team collaborating in modern office" 
+                         class="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4 text-sm text-slate-500">
+                            <span class="bg-purple-50 text-purple-700 font-medium px-3 py-1 rounded-full text-xs">Productivity</span>
+                            <span>•</span>
+                            <span>May 09, 2026</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-4 group-hover:text-blue-600 transition">Efficient Remote Workflows</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">The tools and methodologies our distributed team uses to stay synchronized and maintain high velocity...</p>
+                        <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1.5">Read More <span class="transition-transform group-hover:translate-x-1">→</span></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="mt-20 flex justify-center gap-2">
+                <button class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-slate-600 hover:bg-slate-50 transition">Previous</button>
+                <button class="px-4 py-2 bg-blue-600 text-white rounded-lg font-medium">1</button>
+                <button class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-slate-600 hover:bg-slate-50 transition">2</button>
+                <button class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-slate-600 hover:bg-slate-50 transition">Next</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-white font-bold italic">BRAND_NAME</div>
+            <div class="text-sm">© 2026 Placeholder Inc. All rights reserved.</div>
+            <div class="flex space-x-6 text-sm">
+                <a href="#" class="hover:text-white">Privacy</a>
+                <a href="#" class="hover:text-white">Terms</a>
+                <a href="#" class="hover:text-white">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
